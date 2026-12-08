@@ -4,7 +4,7 @@ Free, machine-readable data for the **Dhaka Metro Rail** (MRT Line 6, Uttara Nor
 
 Maintained by **[MetroPoth](https://metropoth.com)**, the free Dhaka Metro app for route search, fares, next-train times and card balance.
 
-ঢাকা মেট্রোরেলের স্টেশন, ভাড়া ও সময়সূচির ফ্রি ডেটা। অ্যাপে দেখতে চাইলে: **[মেট্রোপথ](https://metropoth.com/bn)**
+ঢাকা মেট্রোরেলের স্টেশন, ভাড়া ও সময়সূচির ফ্রি ডেটা। অ্যাপে দেখতে চাইলে: **[মেট্রোপথ](https://metropoth.com/bn/blog)**
 
 ## Files
 
