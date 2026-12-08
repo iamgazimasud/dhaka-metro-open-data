@@ -1,0 +1,138 @@
+[
+  {
+    "id": "un",
+    "order": 1,
+    "name_en": "Uttara North",
+    "name_bn": "উত্তরা উত্তর",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "uc",
+    "order": 2,
+    "name_en": "Uttara Center",
+    "name_bn": "উত্তরা সেন্টার",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "us",
+    "order": 3,
+    "name_en": "Uttara South",
+    "name_bn": "উত্তরা দক্ষিণ",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "pal",
+    "order": 4,
+    "name_en": "Pallabi",
+    "name_bn": "পল্লবী",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "m11",
+    "order": 5,
+    "name_en": "Mirpur 11",
+    "name_bn": "মিরপুর ১১",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "m10",
+    "order": 6,
+    "name_en": "Mirpur 10",
+    "name_bn": "মিরপুর ১০",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "kaz",
+    "order": 7,
+    "name_en": "Kazipara",
+    "name_bn": "কাজীপাড়া",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "she",
+    "order": 8,
+    "name_en": "Shewrapara",
+    "name_bn": "শেওড়াপাড়া",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "aga",
+    "order": 9,
+    "name_en": "Agargaon",
+    "name_bn": "আগারগাঁও",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "bij",
+    "order": 10,
+    "name_en": "Bijoy Sarani",
+    "name_bn": "বিজয় সরণি",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "far",
+    "order": 11,
+    "name_en": "Farmgate",
+    "name_bn": "ফার্মগেট",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "kar",
+    "order": 12,
+    "name_en": "Karwan Bazar",
+    "name_bn": "কারওয়ান বাজার",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "sha",
+    "order": 13,
+    "name_en": "Shahbag",
+    "name_bn": "শাহবাগ",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "du",
+    "order": 14,
+    "name_en": "Dhaka University",
+    "name_bn": "ঢাকা বিশ্ববিদ্যালয়",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "sec",
+    "order": 15,
+    "name_en": "Bangladesh Secretariat",
+    "name_bn": "বাংলাদেশ সচিবালয়",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "mot",
+    "order": 16,
+    "name_en": "Motijheel",
+    "name_bn": "মতিঝিল",
+    "line": "MRT Line 6",
+    "status": "open"
+  },
+  {
+    "id": "kam",
+    "order": 17,
+    "name_en": "Kamalapur",
+    "name_bn": "কমলাপুর",
+    "line": "MRT Line 6",
+    "status": "under construction"
+  }
+]

@@ -1,0 +1,404 @@
+[
+  {
+    "id": "6",
+    "name_en": "MRT Line 6",
+    "name_bn": "এমআরটি লাইন ৬",
+    "color": "#00a651",
+    "routes": [
+      {
+        "status": "open",
+        "stations": [
+          {
+            "id": "un",
+            "name_en": "Uttara North",
+            "name_bn": "উত্তরা উত্তর"
+          },
+          {
+            "id": "uc",
+            "name_en": "Uttara Center",
+            "name_bn": "উত্তরা সেন্টার"
+          },
+          {
+            "id": "us",
+            "name_en": "Uttara South",
+            "name_bn": "উত্তরা দক্ষিণ"
+          },
+          {
+            "id": "pal",
+            "name_en": "Pallabi",
+            "name_bn": "পল্লবী"
+          },
+          {
+            "id": "m11",
+            "name_en": "Mirpur 11",
+            "name_bn": "মিরপুর ১১"
+          },
+          {
+            "id": "m10",
+            "name_en": "Mirpur 10",
+            "name_bn": "মিরপুর ১০"
+          },
+          {
+            "id": "kaz",
+            "name_en": "Kazipara",
+            "name_bn": "কাজীপাড়া"
+          },
+          {
+            "id": "she",
+            "name_en": "Shewrapara",
+            "name_bn": "শেওড়াপাড়া"
+          },
+          {
+            "id": "aga",
+            "name_en": "Agargaon",
+            "name_bn": "আগারগাঁও"
+          },
+          {
+            "id": "bij",
+            "name_en": "Bijoy Sarani",
+            "name_bn": "বিজয় সরণি"
+          },
+          {
+            "id": "far",
+            "name_en": "Farmgate",
+            "name_bn": "ফার্মগেট"
+          },
+          {
+            "id": "kar",
+            "name_en": "Karwan Bazar",
+            "name_bn": "কারওয়ান বাজার"
+          },
+          {
+            "id": "sha",
+            "name_en": "Shahbag",
+            "name_bn": "শাহবাগ"
+          },
+          {
+            "id": "du",
+            "name_en": "Dhaka University",
+            "name_bn": "ঢাকা বিশ্ববিদ্যালয়"
+          },
+          {
+            "id": "sec",
+            "name_en": "Bangladesh Secretariat",
+            "name_bn": "বাংলাদেশ সচিবালয়"
+          },
+          {
+            "id": "mot",
+            "name_en": "Motijheel",
+            "name_bn": "মতিঝিল"
+          }
+        ]
+      },
+      {
+        "status": "construction",
+        "stations": [
+          {
+            "id": "mot",
+            "name_en": "Motijheel",
+            "name_bn": "মতিঝিল"
+          },
+          {
+            "id": "kam",
+            "name_en": "Kamalapur",
+            "name_bn": "কমলাপুর"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "1",
+    "name_en": "MRT Line 1",
+    "name_bn": "এমআরটি লাইন ১",
+    "color": "#e4007f",
+    "routes": [
+      {
+        "status": "construction",
+        "stations": [
+          {
+            "id": "air",
+            "name_en": "Airport",
+            "name_bn": "বিমানবন্দর"
+          },
+          {
+            "id": "t3",
+            "name_en": "Airport Terminal 3",
+            "name_bn": "বিমানবন্দর টার্মিনাল ৩"
+          },
+          {
+            "id": "khi",
+            "name_en": "Khilkhet",
+            "name_bn": "খিলক্ষেত"
+          },
+          {
+            "id": "nad",
+            "name_en": "Nadda",
+            "name_bn": "নদ্দা"
+          },
+          {
+            "id": "nb",
+            "name_en": "Notun Bazar",
+            "name_bn": "নতুন বাজার"
+          },
+          {
+            "id": "ub",
+            "name_en": "Uttar Badda",
+            "name_bn": "উত্তর বাড্ডা"
+          },
+          {
+            "id": "bad",
+            "name_en": "Badda",
+            "name_bn": "বাড্ডা"
+          },
+          {
+            "id": "aw",
+            "name_en": "Aftabnagar",
+            "name_bn": "আফতাবনগর"
+          },
+          {
+            "id": "ram",
+            "name_en": "Rampura",
+            "name_bn": "রামপুরা"
+          },
+          {
+            "id": "mal",
+            "name_en": "Malibagh",
+            "name_bn": "মালিবাগ"
+          },
+          {
+            "id": "raj",
+            "name_en": "Rajarbagh",
+            "name_bn": "রাজারবাগ"
+          },
+          {
+            "id": "kam",
+            "name_en": "Kamalapur",
+            "name_bn": "কমলাপুর"
+          }
+        ]
+      },
+      {
+        "status": "construction",
+        "stations": [
+          {
+            "id": "nb",
+            "name_en": "Notun Bazar",
+            "name_bn": "নতুন বাজার"
+          },
+          {
+            "id": "nad",
+            "name_en": "Nadda",
+            "name_bn": "নদ্দা"
+          },
+          {
+            "id": "joa",
+            "name_en": "Joar Sahara",
+            "name_bn": "জোয়ার সাহারা"
+          },
+          {
+            "id": "boa",
+            "name_en": "Boalia",
+            "name_bn": "বোয়ালিয়া"
+          },
+          {
+            "id": "mas",
+            "name_en": "Mastul",
+            "name_bn": "মাস্তুল"
+          },
+          {
+            "id": "pw",
+            "name_en": "Purbachal West",
+            "name_bn": "পূর্বাচল পশ্চিম"
+          },
+          {
+            "id": "pc",
+            "name_en": "Purbachal Centre",
+            "name_bn": "পূর্বাচল সেন্টার"
+          },
+          {
+            "id": "pe",
+            "name_en": "Purbachal East",
+            "name_bn": "পূর্বাচল পূর্ব"
+          },
+          {
+            "id": "pt",
+            "name_en": "Purbachal Terminal",
+            "name_bn": "পূর্বাচল টার্মিনাল"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5N",
+    "name_en": "MRT Line 5 North",
+    "name_bn": "এমআরটি লাইন ৫ উত্তর",
+    "color": "#f39800",
+    "routes": [
+      {
+        "status": "construction",
+        "stations": [
+          {
+            "id": "hem",
+            "name_en": "Hemayetpur",
+            "name_bn": "হেমায়েতপুর"
+          },
+          {
+            "id": "bal",
+            "name_en": "Baliarpur",
+            "name_bn": "বলিয়ারপুর"
+          },
+          {
+            "id": "mad",
+            "name_en": "Madhumati",
+            "name_bn": "মধুমতি"
+          },
+          {
+            "id": "ami",
+            "name_en": "Amin Bazar",
+            "name_bn": "আমিন বাজার"
+          },
+          {
+            "id": "gab",
+            "name_en": "Gabtoli",
+            "name_bn": "গাবতলী"
+          },
+          {
+            "id": "dar",
+            "name_en": "Darus Salam",
+            "name_bn": "দারুস সালাম"
+          },
+          {
+            "id": "m1",
+            "name_en": "Mirpur 1",
+            "name_bn": "মিরপুর ১"
+          },
+          {
+            "id": "m10",
+            "name_en": "Mirpur 10",
+            "name_bn": "মিরপুর ১০"
+          },
+          {
+            "id": "m14",
+            "name_en": "Mirpur 14",
+            "name_bn": "মিরপুর ১৪"
+          },
+          {
+            "id": "kac",
+            "name_en": "Kachukhet",
+            "name_bn": "কচুক্ষেত"
+          },
+          {
+            "id": "ban",
+            "name_en": "Banani",
+            "name_bn": "বনানী"
+          },
+          {
+            "id": "gul",
+            "name_en": "Gulshan 2",
+            "name_bn": "গুলশান ২"
+          },
+          {
+            "id": "nb",
+            "name_en": "Notun Bazar",
+            "name_bn": "নতুন বাজার"
+          },
+          {
+            "id": "bha",
+            "name_en": "Bhatara",
+            "name_bn": "ভাটারা"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "5S",
+    "name_en": "MRT Line 5 South",
+    "name_bn": "এমআরটি লাইন ৫ দক্ষিণ",
+    "color": "#8b4fb3",
+    "routes": [
+      {
+        "status": "planned",
+        "stations": [
+          {
+            "id": "gab",
+            "name_en": "Gabtoli",
+            "name_bn": "গাবতলী"
+          },
+          {
+            "id": "tec",
+            "name_en": "Technical",
+            "name_bn": "টেকনিক্যাল"
+          },
+          {
+            "id": "kal",
+            "name_en": "Kallyanpur",
+            "name_bn": "কল্যাণপুর"
+          },
+          {
+            "id": "shy",
+            "name_en": "Shyamoli",
+            "name_bn": "শ্যামলী"
+          },
+          {
+            "id": "col",
+            "name_en": "College Gate",
+            "name_bn": "কলেজ গেট"
+          },
+          {
+            "id": "asa",
+            "name_en": "Asad Gate",
+            "name_bn": "আসাদ গেট"
+          },
+          {
+            "id": "rus",
+            "name_en": "Shukrabad",
+            "name_bn": "শুক্রাবাদ"
+          },
+          {
+            "id": "kar",
+            "name_en": "Karwan Bazar",
+            "name_bn": "কারওয়ান বাজার"
+          },
+          {
+            "id": "hat",
+            "name_en": "Hatirjheel",
+            "name_bn": "হাতিরঝিল"
+          },
+          {
+            "id": "tej",
+            "name_en": "Tejgaon",
+            "name_bn": "তেজগাঁও"
+          },
+          {
+            "id": "aw",
+            "name_en": "Aftabnagar",
+            "name_bn": "আফতাবনগর"
+          },
+          {
+            "id": "ac",
+            "name_en": "Aftabnagar Centre",
+            "name_bn": "আফতাবনগর সেন্টার"
+          },
+          {
+            "id": "ae",
+            "name_en": "Aftabnagar East",
+            "name_bn": "আফতাবনগর পূর্ব"
+          },
+          {
+            "id": "nas",
+            "name_en": "Nasirabad",
+            "name_bn": "নাসিরাবাদ"
+          },
+          {
+            "id": "das",
+            "name_en": "Dasherkandi",
+            "name_bn": "দাশেরকান্দি"
+          }
+        ]
+      }
+    ]
+  }
+]

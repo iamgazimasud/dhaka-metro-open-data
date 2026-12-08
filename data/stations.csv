@@ -1,0 +1,18 @@
+id,order,name_en,name_bn,line,status
+un,1,"Uttara North","উত্তরা উত্তর",MRT Line 6,open
+uc,2,"Uttara Center","উত্তরা সেন্টার",MRT Line 6,open
+us,3,"Uttara South","উত্তরা দক্ষিণ",MRT Line 6,open
+pal,4,"Pallabi","পল্লবী",MRT Line 6,open
+m11,5,"Mirpur 11","মিরপুর ১১",MRT Line 6,open
+m10,6,"Mirpur 10","মিরপুর ১০",MRT Line 6,open
+kaz,7,"Kazipara","কাজীপাড়া",MRT Line 6,open
+she,8,"Shewrapara","শেওড়াপাড়া",MRT Line 6,open
+aga,9,"Agargaon","আগারগাঁও",MRT Line 6,open
+bij,10,"Bijoy Sarani","বিজয় সরণি",MRT Line 6,open
+far,11,"Farmgate","ফার্মগেট",MRT Line 6,open
+kar,12,"Karwan Bazar","কারওয়ান বাজার",MRT Line 6,open
+sha,13,"Shahbag","শাহবাগ",MRT Line 6,open
+du,14,"Dhaka University","ঢাকা বিশ্ববিদ্যালয়",MRT Line 6,open
+sec,15,"Bangladesh Secretariat","বাংলাদেশ সচিবালয়",MRT Line 6,open
+mot,16,"Motijheel","মতিঝিল",MRT Line 6,open
+kam,17,"Kamalapur","কমলাপুর",MRT Line 6,under construction
